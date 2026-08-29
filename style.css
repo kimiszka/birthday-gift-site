@@ -1,0 +1,164 @@
+body {
+    text-align: center;
+    background: linear-gradient(#FFE2FE, #59C9A5);
+    font-family: Cormorant Garamond, bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.breaking-news {
+    margin-bottom: 0px; 
+    text-shadow: 0px 1px 5px black;
+    font-size: 40px;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+
+}
+
+.celebration {
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+#name {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 70px;
+    text-shadow: 0 0 3px #4D243D;
+    color: black;
+}
+
+#age {
+    color: #4D243D;
+    font-style: italic;
+    margin: 10px auto;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    background: #FCFCFC;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+#birthday-date {
+    color: #4D243D;
+    margin-top: 0px;
+    background: #FCFCFC;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+#bday-date {
+    background: #020122;
+    color: #FCFCFC;
+    margin: 5px auto;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#nadia-d{
+    width: 250px;
+    height: 250px;
+    margin-bottom: 10px;
+    border-radius: 150px;
+    border: 5px solid #DA627D;
+}
+
+#intro {
+    margin-bottom: 10px;
+    color: #4D243D;
+    
+}
+
+#gift-title2 {
+    font-size: 20px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    color: #4D243D;
+}
+
+#born {
+    margin-top: 0px;
+    margin-bottom: 10px;
+    font-size: 30px;
+    background: #FCFCFC;
+    color: #4D243D;
+    padding: 6px 10px 10px;
+    border-radius: 6px;
+}
+
+#staycalm {
+    width: 350px;
+    height: 350px;
+    margin-top: 10px;
+    margin-bottom: 10px;}
+
+.gift-title {
+    margin-top: 30px;
+    margin-bottom: 5px;
+    font-size: 30px;
+    font-weight: bold; 
+    color: #4D243D; 
+}
+
+
+.gift-title2 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 25px;
+    color: #4D243D;
+}
+
+.gift-hint {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-style: italic;
+    font-size: 20px;
+    color: #4D243D;
+}
+
+.gift-img {
+    width: 500px;
+    height: 500px;
+    background-image: url("IMG/cat-gift.png");
+    background-size: cover;
+    background-position: center center;
+    margin: 0 auto;
+    margin-top: 20px;
+    border: 5px solid #BD9391;
+    border-radius: 10px;
+}
+
+#gift-img-crowd-goes-wild:hover {
+   background-image: url("IMG/crowd-goes-wild.gif");
+}
+
+#gift-img-advice:hover{
+    background-image: url("IMG/advice.gif");
+}
+
+#gift-img-why:hover{
+    background-image: url("IMG/why.gif");
+}
+
+#gift-img-chill:hover{
+    background-image: url("IMG/chill.gif");
+}
+
+#gift-img-party:hover{
+    background-image: url("IMG/party.gif");
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+    font-size: 20px;
+}
