@@ -9,9 +9,8 @@ body {
 
 .breaking-news {
     margin-bottom: 0px; 
-    text-shadow: 0px 1px 5px black;
     font-size: 40px;
-    color: white;
+    color: #4D243D;
     padding: 5px 10px;
     border-radius: 6px;
 
@@ -34,7 +33,7 @@ body {
     color: #4D243D;
     font-style: italic;
     margin: 10px auto;
-    margin-top: 20px;
+    margin-top: 30px;
     margin-bottom: 5px;
     background: #FCFCFC;
     padding: 5px 10px;
@@ -43,9 +42,9 @@ body {
 
 #birthday-date {
     color: #4D243D;
-    margin-top: 0px;
+    margin-top: 10px;
     background: #FCFCFC;
-    padding: 5px 10px;
+    padding: 7px 10px;
     border-radius: 6px;
 }
 
@@ -73,6 +72,7 @@ body {
 
 #intro {
     margin-bottom: 10px;
+    margin-top: 10px;
     color: #4D243D;
     
 }
@@ -87,18 +87,18 @@ body {
 #born {
     margin-top: 0px;
     margin-bottom: 10px;
-    font-size: 30px;
+    font-size: 50px;
     background: #FCFCFC;
     color: #4D243D;
-    padding: 6px 10px 10px;
+    padding: 6px 25px;
     border-radius: 6px;
 }
 
 #staycalm {
     width: 350px;
     height: 350px;
-    margin-top: 10px;
-    margin-bottom: 10px;}
+    margin-top: 15px;
+    margin-bottom: 5px;}
 
 .gift-title {
     margin-top: 30px;
