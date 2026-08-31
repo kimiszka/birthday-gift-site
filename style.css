@@ -108,7 +108,6 @@ body {
     color: #4D243D; 
 }
 
-
 .gift-title2 {
     margin-top: 10px;
     margin-bottom: 5px;
@@ -136,6 +135,15 @@ body {
     border-radius: 10px;
 }
 
+#breaking-news {
+    margin-top: 60px;
+    margin-bottom: 5px;
+    font-size: 40px;
+    color: #4D243D;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
 #gift-img-crowd-goes-wild:hover {
    background-image: url("IMG/crowd-goes-wild.gif");
 }
@@ -152,6 +160,21 @@ body {
     background-image: url("IMG/chill.gif");
 }
 
+#gift-img-spongebob:hover{
+    background-image: url("IMG/spongebob.gif");
+}
+
+#gift-img-dwight:hover {
+    background-image: url("IMG/dwight.gif");
+}
+
+#gift-img-aww:hover {
+    background-image: url("IMG/aww.gif");
+}
+
+#gift-img-crowd-goes-wild:hover {
+   background-image: url("IMG/crowd-goes-wild.gif");
+}
 #gift-img-party:hover{
     background-image: url("IMG/party.gif");
 }
